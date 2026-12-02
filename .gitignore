@@ -1,0 +1,67 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project local outputs and datasets
+logs/
+motion_data_npz/
+motion_data_csv/lafan1
+
+# Local playback/export outputs
+videos/
+*.mp4
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt
+
+# Local runtime and tool metadata
+.codex/
+.agents/
+*.log
+MUJOCO_LOG.TXT
+
+# Local experiment/config overrides
+.env
+.env.*
+!.env.example
+
+# Generated diagnostics
+nan_dumps/
+*_output/
+rsl_rl_lib.egg-info/
+rsl_rl/modules/transformer_bp.py
+rsl_rl/modules/transformer.py
+src/tasks/uni_track
+
+

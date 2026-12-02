@@ -1,0 +1,1 @@
+"""KungfuBot tracking task configurations."""
