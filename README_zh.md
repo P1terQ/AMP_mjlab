@@ -1,5 +1,17 @@
 # AMP_mjlab
 
+## 本次整理版说明
+
+GitHub 仓库：[P1terQ/AMP_mjlab](https://github.com/P1terQ/AMP_mjlab)
+
+本次上传版只保留源码、训练动作和一个可用的 G1 AMP checkpoint：
+
+```text
+checkpoints/g1_amp_locomotion_model_43600.pt
+```
+
+该 checkpoint 用于 G1 locomotion/recovery 回放。训练日志和其他迭代 checkpoint 已移除。仓库中的具体环境配置、训练、回放和导出命令继续参考本 README；首次克隆后先执行 `git lfs install` 和 `git lfs pull`。
+
 [English README](README.md)
 
 部署集成代码位于 [ccrpRepo/wbc_fsm](https://github.com/ccrpRepo/wbc_fsm) 项目中的 `MJAmp State`。
