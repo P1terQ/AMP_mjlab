@@ -316,3 +316,23 @@ PBHC/KungfuBot 源 `.npz` 通常包含 `framerate`、`joint_names`、`joint_pos`
 
 - 感谢 [unitreerobotics/unitree_rl_mjlab](https://github.com/unitreerobotics/unitree_rl_mjlab) 项目的开源工作与启发。
 - 感谢 [Open-X-Humanoid/TienKung-Lab](https://github.com/Open-X-Humanoid/TienKung-Lab)，本项目在 rsl_rl 的 AMP 部分参考了该实现。
+
+## mjlab Whole-Body Tracking / Motion Mimic
+
+本仓库同时保留 mjlab 环境下的 motion mimic 权重，和 IsaacLab 版 `whole_body_tracking` 分开：
+
+```text
+checkpoints/motion_mimic/g1/
+  jump_subject1.onnx
+  hooks_punch.onnx
+
+checkpoints/motion_mimic/h2/
+  body_stretch.onnx
+  wave.onnx
+  dance_basic_chaines.onnx
+  dance_hiphop.onnx
+  high_jump.onnx
+  throw_ball.onnx
+```
+
+这些是独立动作的导出 policy，不是同一个多动作 policy。对应训练 task 包括 `Unitree-G1-WBT-*`、`Unitree-G1-WholeBody-Shadowing-Flat` 和 `Unitree-H2-WBT-*`。
